@@ -1,42 +1,24 @@
-### Hi! I'm Sanya Sajin :)
+# Hi, I’m Sanya Sajin :)
 
-### 🚀 About Me
+I’m a junior and Presidential Scholar at Boston University, studying Mathematics (Statistics) and Data Science with a minor in Economics. I like taking messy, real-world data and turning it into something people can actually use.
 
-A Presidential Scholar at Boston University, pursuing a dual degree in Data Science and Statistics, with a minor in Economics. I'm passionate about leveraging Machine Learning, Data Science, AI, and Quantitative Methods to extract actionable insights and solve complex challenges in technology and finance.
+## What I’m working on
 
-### 🛠️ Tech Stack
+- **[LeaseLens](https://github.com/sanya-sajin/LeaseLens):** background checks for Boston apartments, which I started while looking for my own. It joins four city datasets every night, matches 98.9% of code violations to the right building, and links LLCs that look like the same landlord. Built with Python, SQL, dbt, DuckDB and Postgres.
+- **Bayesian inference research:** I work with Prof. Jonathan Huggins at BU on making ecosystem models faster to calibrate, using Python, JAX and active subspaces.
+- **BU Spark!:** I run the TechTalks, from finding speakers to moderating panels.
 
-My toolkit includes robust capabilities for data analysis, machine learning, and visualization:
+## Tools I use
 
-* **Languages**: `Python` (Pandas, NumPy, Scikit-learn, TensorFlow), `R`, `SQL`, `Stata`
+- **Languages:** Python, SQL, R, Stata, Rust
+- **Machine learning and stats:** PyTorch, JAX, TensorFlow, Scikit-learn, Pandas
+- **Data engineering:** dbt, DuckDB, PostgreSQL, Supabase, GitHub Actions, Git
+- **Apps and visualization:** Streamlit, Vercel, Tableau, Power BI, Excel
 
-* **ML/DL**: `TensorFlow`, `Scikit-learn`
+## Let’s connect
 
-* **Data Viz & BI**: `Power BI`, `Tableau`, `Google Data Studio`, `Excel`
+I’m looking for Summer 2027 internships in data science, data engineering and machine learning.
 
-* **Tools**: `Git`/`GitHub`, `Jupyter Notebook`, `VS Code`
-
-### 🌐 Let's Connect
-
-I'm eager to connect and discuss opportunities in data science, machine learning, and quantitative roles.
-
-* **LinkedIn**: [Sanya Sajin](https://www.linkedin.com/in/sanyasajin)
-
-* **Resume**: [View My Resume](https://github.com/sanya-sajin/sanya-sajin/blob/main/Sanya%20Sajin%20Resume.pdf) 
-
-* **Email**: sanyass@bu.edu
-
-<!--
-**sanya-sajin/sanya-sajin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Resume](https://github.com/sanya-sajin/sanya-sajin/blob/main/Sanya%20Sajin%20Resume.pdf)
+- [LinkedIn](https://www.linkedin.com/in/sanyasajin)
+- <sanyass@bu.edu>
